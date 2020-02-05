@@ -3,7 +3,7 @@ Welcome to modding 101, here is a list of examples on how to mod the code.
 
 ### Adding names & classes
 To add a custom name, find `quick_names` and insert your new name into the array.
-Example: `, "Ester" `, make sure it is within the `{ }` and it properly follows the commas.
+[Example: `, "Ester" `], make sure it is within the `{ }` and it properly follows the commas.
 
 To add a new class, just do the exact same thing but with `quick_class`.
 
